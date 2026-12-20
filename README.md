@@ -16,3 +16,4 @@ Download external data into the folder of the notebook that uses it, following t
 | [2026-12-05](2026-12-05/) | Server failure prediction, word embeddings, and RNNs |
 | [2026-12-13](2026-12-13/) | Neural networks, Fashion MNIST, and customer churn |
 | [2026-12-18](2026-12-18/) | PreOJIA text and tabular modeling |
+| [2026-12-20](2026-12-20/) | Text classification and query matching |
